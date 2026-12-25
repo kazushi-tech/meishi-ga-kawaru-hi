@@ -1,0 +1,206 @@
+.hk{display:block}
+.hk h2{margin-bottom:clamp(20px,2.6vw,36px)}
+.hk small{font-size:14px;font-weight:400;line-height:1.6}
+.sub{font-size:15px;color:var(--sumi-2);line-height:1.7}
+/* 結論 */
+.hk-top{padding-block:clamp(26px,3.4vw,48px) clamp(48px,6vw,80px)}
+.hk-issue{display:flex;flex-wrap:wrap;gap:0 1.2em;font-size:15px}
+.hk-issue span{color:var(--sumi-2)}
+.hk-issue{align-items:center}
+.hk-nani{margin-top:6px;font-size:clamp(16px,1.4vw,19px);font-weight:500}
+.hk h1{margin-top:clamp(8px,1vw,14px);font-size:clamp(25px,3.1vw,44px);line-height:1.45}
+.hk h1 strong{display:block;font-size:clamp(58px,7.8vw,112px);line-height:1.18;font-weight:800;margin-inline-start:-.03em}
+.sen{margin-top:clamp(20px,2.4vw,34px)}
+.sen-now{position:relative;width:max-content;transform:translateX(-50%);padding-bottom:13px;font-size:clamp(19px,1.8vw,26px);line-height:1.4}
+.sen-now::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);border:9px solid transparent;border-top:11px solid var(--beni);border-bottom:0}
+.sen-bar{display:grid;gap:2px;font-weight:700;line-height:1.3}
+.sen-bar span{display:flex;align-items:center;justify-content:center;min-height:38px;background:var(--hai-2);font-size:16px;white-space:nowrap}
+.sen-bar .z-stop{background:repeating-linear-gradient(135deg,var(--hai-2) 0 5px,#cbcbca 5px 7px)}
+.sen-bar .z-stop{text-shadow:0 0 3px var(--hai-2),0 0 3px var(--hai-2)}
+.sen-bar .z-go{background:var(--sumi);color:#fff}
+.sen-tick{position:relative;height:30px;font-size:15px}
+.sen-tick span{position:absolute;top:4px;transform:translateX(-50%);white-space:nowrap}
+.mittsu{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(22px,2.6vw,40px)}
+.mittsu dt .tag-mihon{margin-inline-start:.8em}
+.mittsu dt,.noshi-n dt{font-weight:700;font-size:16px;line-height:1.5}
+.mittsu dd:not(.sub),.noshi-n dd:not(.sub){font:800 clamp(46px,5.6vw,80px)/1.2 var(--min);letter-spacing:-.01em}
+.mittsu dd small,.noshi-n dd small{font-size:.36em;font-weight:700;margin-inline-start:.15em;letter-spacing:0}
+.mine{margin-top:28px;padding:14px 18px;background:var(--beni-usu);font-size:16px}
+.mine b{white-space:nowrap}
+/* 赤は、足りない所と、いま見てほしい所だけ。良い知らせは墨 */
+.hk h1 .is-naosu{color:var(--beni)}
+.sen-now{color:var(--beni)}
+/* 来た道と訪問 */
+.tag-mihon,.tag-real{margin-inline-end:.7em}
+.kara{width:100%;border-collapse:collapse;margin-top:clamp(20px,2.4vw,32px);table-layout:fixed}
+.kara th,.kara td{text-align:start;padding:15px 0;vertical-align:middle;line-height:1.6;border-bottom:1px solid #cfcfce}
+.kara thead th{font-size:15px;color:var(--sumi-2);font-weight:500;padding-block:6px;border-bottom:1.5px solid var(--sumi)}
+.kara th:first-child{width:52%;padding-inline-end:clamp(16px,3vw,48px)}
+.kara th:last-child,.kara td:last-child{width:19%}
+.kara tbody th{font:800 clamp(18px,1.6vw,22px)/1.5 var(--min)}
+.kara tbody small{display:block;font:400 16px/1.7 var(--go);margin-top:2px}
+.yoko{display:flex;align-items:center;gap:10px;padding-inline-end:104px}
+.yoko i{flex:none;height:18px;background:var(--hai-3);border-radius:0 4px 4px 0;min-width:3px}
+.yoko-b i{background:var(--sumi)}
+.yoko-b{padding-inline-end:44px}
+.yoko b{flex:none;white-space:nowrap;font:800 24px/1.2 var(--min)}
+.kara-yomi{margin-top:18px;font-weight:500}
+.ryu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,84px);align-items:end;margin-top:clamp(40px,5vw,68px)}
+.ryu h3{font:800 clamp(22px,2.2vw,30px)/1.5 var(--min);margin-bottom:10px}
+.hashira{display:grid;grid-template-columns:repeat(4,1fr)}
+.hashira li{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:260px}
+.hashira b{font:800 24px/1.4 var(--min)}
+.hashira .now b{font-size:38px;line-height:1.3}
+.hashira i{display:block;width:24px;flex:none;background:var(--hai-3);border-radius:4px 4px 0 0}
+.hashira .now i{background:var(--beni)}
+.hashira span{width:100%;border-top:1px solid var(--hai-3);text-align:center;padding-top:6px;font-weight:700;line-height:1.5}
+.hashira small{display:block;color:var(--sumi-2)}
+/* 案内の面が右下に開いているあいだは、表をその左に収める */
+@media(min-width:1000px){html:has(.tour:not(.tour-min)) .kara{width:calc(100% - max(0px,470px - var(--edge)))}}
+/* 釣り合いも同じ。欄を上、答えを下に積んで、左に収める */
+@media(min-width:1000px){html:has(.tour:not(.tour-min)) .ts-in{width:calc(100% - max(0px,470px - var(--edge)));grid-template-columns:minmax(0,1fr)}
+html:has(.tour:not(.tour-min)) .ts-in+p{width:calc(100% - max(0px,470px - var(--edge)))}
+html:has(.tour:not(.tour-min)) .ts-form{grid-template-columns:1fr 1fr}
+html:has(.tour:not(.tour-min)) .ts-form>p,html:has(.tour:not(.tour-min)) .ts-form>button{grid-column:1/-1}}
+/* 釣り合い */
+.ts-in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);margin-bottom:26px}
+.ts-form{background:var(--hai);padding:clamp(20px,2.4vw,30px);display:grid;gap:18px;align-content:start}
+.ts-f{display:grid;gap:6px}
+.ts-f label{font-weight:700;line-height:1.5}
+.ts-f label small{display:block;color:var(--sumi-2)}
+.ts-f>span{display:flex;align-items:center;gap:10px;font-weight:700}
+.ts-f .input{width:7em;font:800 26px/1.3 var(--min);text-align:end;min-height:56px}
+.ts-f .input[aria-invalid=true]{border-color:var(--beni);border-width:2.5px}
+.ts-e{color:var(--beni);font-size:15px;font-weight:700;line-height:1.6}
+.ts-e:empty{display:none}
+.ts-form .btn-text{justify-self:start}
+.ts-kotae{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;column-gap:24px;align-content:start}
+.ts-kotae>*{grid-column:1/-1}
+.ts-shiki,.ts-ken{display:grid;grid-template-columns:subgrid}
+.ts-shiki dt{font-weight:700;font-size:16px}
+.ts-shiki dd{font:800 clamp(24px,2.5vw,36px)/1.4 var(--min);white-space:nowrap}
+.ts-shiki .minus{color:var(--beni)}
+.ts-ken{margin-top:16px;padding-top:16px;border-top:1.5px solid var(--sumi)}
+.ts-ken span{display:block;font-weight:700;font-size:16px}
+.ts-ken b{font:800 clamp(40px,5vw,72px)/1.25 var(--min);white-space:nowrap}
+.ts-ken small{font-size:.4em;font-weight:800;margin-inline-start:.1em}
+.ts-dai b{font-size:clamp(26px,2.8vw,38px)}
+.ts-ato b{color:var(--beni)}
+.ts-dakara{margin-top:14px;font:800 clamp(19px,1.7vw,24px)/1.65 var(--min)}
+.ts-naze{margin-top:6px}
+/* 注文 */
+.chumon{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);align-items:stretch}
+.chumon-photo picture,.chumon-photo img{width:100%;height:100%;object-fit:cover}
+.chumon-text{padding:clamp(40px,6vw,96px) max(var(--pad),calc((100vw - var(--maxw))/2)) clamp(40px,5vw,80px) clamp(28px,5vw,80px)}
+.chumon-t th,.chumon-t td{padding-block:11px}
+.kei th,.kei td{font-weight:700;border-bottom:0;border-top:1.5px solid var(--sumi)}
+.noshi-n{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;margin-top:32px}
+.noshi-n>div{display:grid;align-content:space-between}
+.noshi-n dd:not(.sub){font-size:clamp(40px,4vw,56px)}
+.tsuki{grid-column:1/-1;padding-block:20px clamp(40px,5vw,72px)}
+.tsuki summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer;width:max-content;list-style:none}
+.tsuki summary::-webkit-details-marker,.q-g summary::-webkit-details-marker{display:none}
+.tsuki summary::after,.q-ar{content:"";width:.55em;height:.55em;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translate(-2px,-2px);margin-inline-start:.8em;flex:none}
+.tsuki details[open] summary::after,.q-g details[open] .q-ar{transform:rotate(-135deg) translate(-3px,-3px)}
+/* 露出。実測は枠だけの升、見本は塗った升 */
+.tag-real,.tag-mihon{display:inline-block;padding:1px 9px;font-size:13px;font-weight:700;line-height:1.7;border-radius:2px;white-space:nowrap}
+.tag-real{background:var(--sumi);color:#fff}
+.tag-mihon{background:#fff;color:var(--sumi);outline:1.5px dashed var(--hai-3);outline-offset:-1.5px}
+.dare{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(24px,3vw,40px)}
+.dare li{display:flex;align-items:center;min-height:46px;gap:12px}
+.dare li span{width:8.5em;flex:none;font-weight:700;line-height:1.4}
+.dare li i{height:22px;flex:1;background:linear-gradient(var(--sumi),var(--sumi)) 0/var(--p) 100% no-repeat,var(--hai-2);border-radius:0 4px 4px 0}
+.dare li b{width:68px;flex:none;font:800 26px/1.2 var(--min)}
+.dare li:first-child b{font-size:44px}
+.dare small{margin-inline-start:.15em}
+.dare-hitokoto{font:800 clamp(24px,2.5vw,36px)/1.5 var(--min);margin-block:10px}
+.expo-h{margin-top:clamp(44px,5vw,72px);padding-top:22px;border-top:1.5px solid var(--sumi);font:800 clamp(22px,2.2vw,30px)/1.5 var(--min)}
+.expo-h .tag-mihon{margin-inline-start:.9em;font-family:var(--go);vertical-align:middle}
+.expo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:24px}
+.expo h4{margin:0;font-size:17px;line-height:1.6}
+.expo-now{display:flex;align-items:baseline;font-weight:700;margin:4px 0 12px;line-height:1.2}
+.expo-now>span:first-child{font:800 34px/1.2 var(--min);color:var(--sumi-2)}
+.expo-now i{align-self:center;width:26px;height:2px;background:var(--sumi-2);margin-inline:12px 14px;position:relative}
+.expo-now i::after{content:"";position:absolute;right:0;top:-3px;width:8px;height:8px;border-top:2px solid var(--sumi-2);border-right:2px solid var(--sumi-2);transform:rotate(45deg)}
+.expo-now b{font:800 58px/1.1 var(--min);margin-inline-end:4px}
+.expo-now small{color:var(--sumi-2);font-size:15px}
+.expo-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.expo-cols li{display:grid;text-align:center;line-height:1.5;font-size:15px}
+.expo-cols li b{font-size:18px}
+.masu{display:flex;flex-direction:column-reverse;gap:2px;margin:4px 0 6px}
+.masu i{height:9px;background:var(--hai-2);border-radius:1px}
+.masu .on{background:var(--hai-3)}
+.expo-cols li:last-child .on{background:var(--beni)}
+/* 11問 */
+.q-g{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:12px clamp(24px,4vw,56px);padding-top:18px;border-top:1.5px solid var(--sumi)}
+.q-g+.q-g{margin-top:clamp(36px,4vw,56px)}
+.q-g h3 b{font:800 38px/1.3 var(--min);display:block}
+.q-g>div p{font-size:15px;color:var(--sumi-2);line-height:1.7}
+.q-g li{border-bottom:1px solid var(--hai-2)}
+.q-g summary{display:grid;grid-template-columns:minmax(0,1fr) auto 24px;gap:4px 20px;align-items:center;min-height:62px;padding-block:10px;cursor:pointer;list-style:none}
+.q-g summary:hover .q-t{text-decoration:underline;text-underline-offset:.25em}
+.q-t{font-weight:700;line-height:1.6}
+.q-out{font-size:15px;color:var(--sumi-2)}
+.q-ar{justify-self:center;margin:0}
+.mk{display:flex;gap:14px;font-size:15px;line-height:1.4;color:var(--sumi-2)}
+.mk>span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.mk i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--hai-3)}
+.mk .on{color:var(--sumi);font-weight:700}
+.mk .on i{background:var(--sumi);box-shadow:none}
+.q-in{background:var(--hai);padding:22px clamp(18px,2.4vw,30px);margin-bottom:18px}
+.q-in dl{display:grid;gap:16px}
+.q-in dl>div{display:grid;grid-template-columns:11.5em minmax(0,1fr);gap:4px 20px;font-size:16px}
+.q-in dt{font-weight:700;line-height:1.8}
+.q-in dd .tag-real,.q-in dd .tag-mihon{margin-inline-end:.7em}
+.q-in dd small{display:block;color:var(--sumi-2);font-size:15px;line-height:1.75}
+.q-in a{display:inline-flex;align-items:center;min-height:44px;margin-block:-8px;font-weight:700}
+/* やったこと・やること */
+.yaru{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(36px,6vw,88px)}
+.yaru h3{font:800 clamp(22px,2vw,28px)/1.5 var(--min)}
+.yaru-next h3{font-size:clamp(26px,3vw,38px)}
+.yaru ol{margin-top:12px}
+.yaru li{padding-block:16px;border-top:1px solid #cfcfce}
+.yaru li p{line-height:1.7}
+.yaru li small{display:flex;gap:1.2em;color:var(--sumi-2);font-size:15px;margin-top:4px}
+.yaru-next li p{font-size:clamp(17px,1.5vw,21px);font-weight:700}
+.yaru-next li small span{color:var(--beni);font-weight:700}
+/* 出どころ */
+.dokoro-in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px clamp(24px,5vw,72px)}
+.dokoro dl>div{padding-block:16px;border-bottom:1px solid var(--hai-2)}
+.dokoro dl>div:first-child{padding-top:4px}
+.dokoro dt{font-weight:700}
+.dokoro dd{font-size:16px}
+@media(max-width:900px){
+  .ryu,.ts-in,.dare,.expo,.yaru,.dokoro-in,.q-g,.chumon{grid-template-columns:minmax(0,1fr)}
+  .chumon-photo picture{aspect-ratio:16/10}
+  .chumon-text{padding-inline:var(--pad)}
+  .q-g>div h3{display:flex;align-items:baseline;gap:.5em}
+  .q-g>div h3 b{font-size:26px}
+}
+@media(max-width:600px){
+  .hk-issue{font-size:14px;line-height:1.7}
+  .mittsu{grid-template-columns:1fr 1fr;gap:18px 20px}
+  .mittsu>div:first-child{grid-column:1/-1}
+  .mittsu>div:first-child dd:not(.sub){font-size:62px}
+  .sen-now{transform:translateX(-62%)}.sen-now::after{left:62%}
+  .sen-bar span{font-size:15px}
+  /* 来た道：名前としたことを上、2本の棒を下に並べる */
+  .kara,.kara tbody,.kara tr{display:block}
+  .kara thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
+  .kara tbody tr{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:6px 14px;padding-block:16px;border-bottom:1px solid #cfcfce}
+  .kara tbody th,.kara tbody td{padding:0!important;border:0;width:auto!important}
+  .kara tbody th{grid-column:1/-1}
+  .kara tbody td::before{content:"訪問";display:block;font-size:14px;color:var(--sumi-2)}
+  .kara tbody td:last-child::before{content:"注文（件）"}
+  .yoko{padding-inline-end:86px}.yoko-b{padding-inline-end:40px}
+  .mittsu dt .tag-mihon{margin-inline-start:.4em;padding-inline:6px}
+  .ts-shiki{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+  .ts-shiki>div{display:flex;justify-content:space-between;align-items:baseline}
+  .ts-kotae{column-gap:8px}.ts-ken span{font-size:14px}.ts-ken b{font-size:38px}.ts-dai b{font-size:20px}
+  .dare li span{width:7.6em}
+  .tbl{font-size:15px}.chumon-t th,.chumon-t td{padding-inline:5px}.chumon-t td:last-child{padding-inline-end:0}
+  .q-g summary{grid-template-columns:minmax(0,1fr) 24px;padding-block:14px}
+  .mk,.q-out{grid-row:2;grid-column:1}
+  .q-in dl>div{grid-template-columns:minmax(0,1fr)}
+  .noshi-n{gap:20px}
+}

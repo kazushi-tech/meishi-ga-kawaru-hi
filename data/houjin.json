@@ -1,0 +1,62 @@
+[
+ {
+  "company": "株式会社 汐見坂工業",
+  "title": "代表取締役社長",
+  "name": "崎山 恵子",
+  "occasion": "shunin",
+  "slug": "aka",
+  "course": "30",
+  "ship": "2027-04-07",
+  "note": "あいさつ状は「﨑山」"
+ },
+ {
+  "company": "夕凪物産株式会社",
+  "title": "営業部長",
+  "name": "浜口 誠",
+  "occasion": "shoshin",
+  "slug": "aka",
+  "course": "15",
+  "ship": "2027-04-07",
+  "note": ""
+ },
+ {
+  "company": "株式会社 鳴瀬商会",
+  "title": "",
+  "name": "鳴瀬 広志",
+  "occasion": "shunin",
+  "slug": "aka",
+  "course": "15",
+  "ship": "2027-04-07",
+  "note": ""
+ },
+ {
+  "company": "有限会社 篠懸金型",
+  "title": "専務取締役",
+  "name": "篠原 徹",
+  "occasion": "shoshin",
+  "slug": "wagyu",
+  "course": "b",
+  "ship": "2027-04-07",
+  "note": ""
+ },
+ {
+  "company": "若葉台塗装株式会社",
+  "title": "大阪工場長",
+  "name": "小野寺 実",
+  "occasion": "eiten",
+  "slug": "wagyu",
+  "course": "b",
+  "ship": "2027-04-07",
+  "note": "去年も同じ品"
+ },
+ {
+  "company": "朝凪ばね工業株式会社",
+  "title": "常務取締役",
+  "name": "斉藤 学",
+  "occasion": "shunin",
+  "slug": "aka",
+  "course": "15",
+  "ship": "2027-04-07",
+  "note": "お知らせに「ご厚志は辞退」とある"
+ }
+]

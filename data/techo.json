@@ -1,0 +1,27 @@
+{
+  "people": [
+    { "id": "watanabe", "side": "kojin", "name": "渡邉 誠一", "org": "営業部", "title": "部長", "relation": "joshi", "next": "shoshin", "traits": ["kazoku"], "memo": "奥さまと、小学生のお子さんが2人。お酒は飲まない。",
+      "plans": [{ "date": "2027-04-09", "label": "昇進祝いが届く日" }],
+      "records": [{ "date": "2027-04-01", "dir": "out", "occasion": "shoshin", "slug": "wagyu", "course": "c", "price": 22000, "with": "営業部の8人で", "note": "1人2,750円ずつ集めた。", "remind": true }] },
+    { "id": "sakiyama", "side": "houjin", "name": "﨑山 恵子", "org": "株式会社 汐見坂工業", "title": "代表取締役社長", "relation": "shacho", "next": "shunin", "traits": [], "memo": "「﨑」はあいさつ状の字。届け先は本社の秘書室。",
+      "plans": [{ "date": "2027-04-07", "label": "社長就任の日" }],
+      "records": [{ "date": "2025-06-27", "dir": "out", "occasion": "shunin", "slug": "tabi", "course": "b", "price": 22000, "with": "会社から", "note": "専務になったとき。1週間後にお礼の電話をいただいた。", "remind": false }] },
+    { "id": "onodera", "side": "houjin", "name": "小野寺 実", "org": "若葉台塗装株式会社", "title": "大阪工場長", "relation": "yakuin", "next": "eiten", "traits": [], "memo": "工場に届ける。午前中は現場に出ている。",
+      "plans": [{ "date": "2027-04-07", "label": "大阪へ移る日" }],
+      "records": [{ "date": "2026-04-08", "dir": "out", "occasion": "shoshin", "slug": "wagyu", "course": "b", "price": 11000, "with": "会社から", "note": "工場長になったとき。", "remind": false }] },
+    { "id": "nomoto", "side": "kojin", "name": "野本 遥", "org": "広報室", "title": "主任", "relation": "doryo", "next": "shoshin", "traits": ["ie"], "memo": "同期。珈琲は豆から淹れる。",
+      "plans": [{ "date": "2027-04-26", "label": "お返しを渡すころ" }],
+      "records": [{ "date": "2027-03-26", "dir": "in", "item": "焼き菓子の詰め合わせ", "price": 4000, "with": "", "note": "私が営業部に移ったときに。" }, { "date": "2026-07-01", "dir": "out", "occasion": "shoshin", "slug": "coffee", "course": "b", "price": 5500, "with": "1人で", "note": "主任になったとき。", "remind": false }] },
+    { "id": "omori", "side": "kojin", "name": "大森 和夫", "org": "元 品質管理部", "title": "", "relation": "joshi", "next": "taishoku", "traits": ["fufu"], "memo": "新人のときの指導役。退職してから、ご夫婦で畑を始めた。",
+      "plans": [{ "date": "2027-06-30", "label": "退職から1年。便りを出す" }],
+      "records": [{ "date": "2026-06-30", "dir": "out", "occasion": "taishoku", "slug": "tabi", "course": "b", "price": 22000, "with": "教わった7人で", "note": "送別会で手渡した。秋に、宿の写真が届いた。", "remind": false }] },
+    { "id": "chichi", "side": "kojin", "name": "佐伯 修", "org": "父", "title": "", "relation": "kazoku", "next": "taishoku", "traits": ["fufu", "dekakeru"], "memo": "母と2人暮らし。退職したら、列車で出かけたいと話していた。",
+      "plans": [{ "date": "2027-09-30", "label": "父が退職する日" }],
+      "records": [{ "date": "2025-04-05", "dir": "in", "item": "腕時計", "price": 30000, "with": "母と2人から", "note": "私が主任になったときに。" }] },
+    { "id": "ishikura", "side": "kojin", "name": "石倉 千夏", "org": "高松支店", "title": "", "relation": "doryo", "next": "eiten", "traits": ["tanshin", "ie"], "memo": "後輩。高松で一人暮らし。",
+      "plans": [],
+      "records": [{ "date": "2026-10-01", "dir": "out", "occasion": "eiten", "slug": "daidokoro", "course": "b", "price": 5500, "with": "1人で", "note": "高松へ移ったとき。小鍋を選んだと聞いた。", "remind": true }] },
+    { "id": "saito", "side": "houjin", "name": "斉藤 学", "org": "朝凪ばね工業株式会社", "title": "常務取締役", "relation": "yakuin", "next": "shunin", "traits": [], "refuse": true, "memo": "就任のお知らせに「ご厚志は辞退」とある。品は送らず、手紙だけにする。",
+      "plans": [], "records": [] }
+  ]
+}

@@ -1,0 +1,9 @@
+.yomu{margin-top:8px;font-size:15px}
+.yomu-dlg{width:min(760px,calc(100vw - 32px))}
+.yomu-dlg h3{margin:22px 0 6px;font-size:17px}
+.yomu-dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px 16px;margin-top:18px;font-size:15px;line-height:1.7}
+.yomu-dl dt{font-weight:700}
+.yomu-body{white-space:pre-line;font-size:14px;line-height:1.8;background:var(--hai);padding:16px;max-height:15em;overflow:auto}
+.yomu-dlg details{margin-top:10px;border-top:1px solid var(--hai-2)}
+.yomu-dlg summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:500;font-size:15px}
+.yomu-dlg pre{font:13px/1.6 ui-monospace,Menlo,monospace;background:var(--hai);padding:14px;overflow:auto;max-height:20em;white-space:pre-wrap;overflow-wrap:anywhere}

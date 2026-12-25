@@ -1,0 +1,367 @@
+[
+ {
+  "id": "M-0401-040",
+  "at": "2027-04-01 11:52",
+  "kind": "kojin",
+  "slug": "tabi",
+  "course": "b",
+  "price": 22000,
+  "occasion": "taishoku",
+  "relation": "joshi",
+  "buyer": {
+   "name": "岩瀬 健",
+   "dept": "品質管理部",
+   "people": 7
+  },
+  "to": {
+   "company": "",
+   "title": "部長",
+   "name": "渡邊 隆",
+   "place": "jitaku"
+  },
+  "gift": {
+   "omote": "御退職御祝",
+   "mode": "names",
+   "dept": "",
+   "names": [
+    "岩瀬 健"
+   ],
+   "company": "",
+   "title": "",
+   "others": true,
+   "paper": "shiro",
+   "card": "長いあいだ、ありがとうございました。",
+   "members": [
+    "岩瀬 健",
+    "大野 沙織",
+    "栁田 拓也",
+    "宮本 亜希",
+    "谷口 彩花",
+    "安藤 俊",
+    "松尾 由紀"
+   ]
+  },
+  "status": "insatsu",
+  "due": "2027-04-05 17:00",
+  "ship": "2027-04-08",
+  "checks": [
+   {
+    "kind": "ji",
+    "state": "ok",
+    "text": "「邊」は名刺の写真で確かめ済み"
+   }
+  ]
+ },
+ {
+  "id": "M-0401-037",
+  "at": "2027-04-01 11:20",
+  "kind": "houjin",
+  "slug": "aka",
+  "course": "30",
+  "price": 33000,
+  "occasion": "shunin",
+  "relation": "shacho",
+  "buyer": {
+   "name": "総務部 野村",
+   "dept": "藍沢精機株式会社",
+   "people": 1
+  },
+  "to": {
+   "company": "株式会社 凪野倉庫",
+   "title": "代表取締役社長",
+   "name": "﨑田 恵子",
+   "place": "kaisha"
+  },
+  "gift": {
+   "omote": "御就任御祝",
+   "mode": "company",
+   "dept": "",
+   "names": [
+    "大沢 進"
+   ],
+   "company": "藍沢精機株式会社",
+   "title": "代表取締役社長",
+   "others": false,
+   "paper": "shiro",
+   "card": "",
+   "members": []
+  },
+  "status": "kakunin",
+  "due": "2027-04-05 17:00",
+  "ship": "2027-04-07",
+  "checks": [
+   {
+    "kind": "ji",
+    "state": "ask",
+    "text": "注文は「崎田」、あいさつ状は「﨑田」。あいさつ状の字に合わせてよいかを確かめる"
+   }
+  ]
+ },
+ {
+  "id": "M-0401-033",
+  "at": "2027-04-01 10:47",
+  "kind": "kojin",
+  "slug": "coffee",
+  "course": "b",
+  "price": 5500,
+  "occasion": "eiten",
+  "relation": "doryo",
+  "buyer": {
+   "name": "小山 朋子",
+   "dept": "",
+   "people": 1
+  },
+  "to": {
+   "company": "",
+   "title": "",
+   "name": "尾﨑 祐実",
+   "place": "link"
+  },
+  "gift": {
+   "omote": "御祝",
+   "mode": "names",
+   "dept": "",
+   "names": [
+    "小山 朋子"
+   ],
+   "company": "",
+   "title": "",
+   "others": false,
+   "paper": "kinari",
+   "card": "向こうでも、朝の一杯を。",
+   "members": []
+  },
+  "status": "hasso",
+  "due": "2027-04-05 17:00",
+  "ship": "2027-04-07",
+  "checks": [
+   {
+    "kind": "link",
+    "state": "ok",
+    "text": "受け取る人が、4月1日 13:05 に住所を入れた"
+   }
+  ]
+ },
+ {
+  "id": "M-0401-029",
+  "at": "2027-04-01 10:15",
+  "kind": "kojin",
+  "slug": "totonoeru",
+  "course": "b",
+  "price": 23100,
+  "occasion": "shoshin",
+  "relation": "joshi",
+  "buyer": {
+   "name": "野口 彩",
+   "dept": "開発二課",
+   "people": 8
+  },
+  "to": {
+   "company": "",
+   "title": "部長",
+   "name": "髙木 徳久",
+   "place": "jitaku"
+  },
+  "gift": {
+   "omote": "御昇進御祝",
+   "mode": "dept",
+   "dept": "",
+   "names": [],
+   "company": "",
+   "title": "",
+   "others": false,
+   "paper": "shiro",
+   "card": "",
+   "members": []
+  },
+  "status": "mitei",
+  "due": "2027-04-05 17:00",
+  "ship": "2027-04-09",
+  "checks": [
+   {
+    "kind": "wait",
+    "state": "ask",
+    "text": "のしの名前がまだ。4月2日 9時に、決めていないことをお知らせする"
+   }
+  ]
+ },
+ {
+  "id": "M-0401-022",
+  "at": "2027-04-01 09:31",
+  "kind": "kojin",
+  "slug": "daidokoro",
+  "course": "b",
+  "price": 5500,
+  "occasion": "eiten",
+  "relation": "doryo",
+  "buyer": {
+   "name": "森 大地",
+   "dept": "",
+   "people": 1
+  },
+  "to": {
+   "company": "",
+   "title": "",
+   "name": "栁川 亮",
+   "place": "link"
+  },
+  "gift": {
+   "omote": "御栄転御祝",
+   "mode": "names",
+   "dept": "",
+   "names": [
+    "森 大地"
+   ],
+   "company": "",
+   "title": "",
+   "others": false,
+   "paper": "ai",
+   "card": "",
+   "members": []
+  },
+  "status": "mitei",
+  "due": "2027-04-05 17:00",
+  "ship": "2027-04-09",
+  "checks": [
+   {
+    "kind": "link",
+    "state": "ask",
+    "text": "受け取る人の住所がまだ。4月2日 9時に、もう一度お知らせする"
+   }
+  ]
+ },
+ {
+  "id": "M-0401-018",
+  "at": "2027-04-01 09:04",
+  "kind": "kojin",
+  "slug": "hana",
+  "course": "b",
+  "price": 11000,
+  "occasion": "taishoku",
+  "relation": "joshi",
+  "buyer": {
+   "name": "原 俊介",
+   "dept": "経理部",
+   "people": 5
+  },
+  "to": {
+   "company": "",
+   "title": "課長",
+   "name": "吉田 美和",
+   "place": "kaisha"
+  },
+  "gift": {
+   "omote": "御礼",
+   "mode": "dept",
+   "dept": "経理部一同",
+   "names": [],
+   "company": "",
+   "title": "",
+   "others": false,
+   "paper": "beni",
+   "card": "毎月の締め日を、一緒に越えてくださいました。",
+   "members": []
+  },
+  "status": "insatsu",
+  "due": "2027-04-05 17:00",
+  "ship": "2027-04-09",
+  "checks": [
+   {
+    "kind": "date",
+    "state": "ok",
+    "text": "最後の出社日は4月9日。午前中に届ける"
+   }
+  ]
+ },
+ {
+  "id": "M-0331-112",
+  "at": "2027-03-31 18:26",
+  "kind": "houjin",
+  "slug": "wagyu",
+  "course": "b",
+  "price": 11000,
+  "occasion": "shunin",
+  "relation": "yakuin",
+  "buyer": {
+   "name": "総務部 野村",
+   "dept": "藍沢精機株式会社",
+   "people": 1
+  },
+  "to": {
+   "company": "株式会社 帆浦硝子",
+   "title": "常務取締役",
+   "name": "廣岡 祥子",
+   "place": "kaisha"
+  },
+  "gift": {
+   "omote": "御就任御祝",
+   "mode": "company",
+   "dept": "",
+   "names": [
+    "大沢 進"
+   ],
+   "company": "藍沢精機株式会社",
+   "title": "代表取締役社長",
+   "others": false,
+   "paper": "shiro",
+   "card": "",
+   "members": []
+  },
+  "status": "sumi",
+  "due": "2027-04-01 10:00",
+  "ship": "2027-04-01",
+  "checks": [
+   {
+    "kind": "ji",
+    "state": "ok",
+    "text": "「廣」はあいさつ状で確かめ済み"
+   }
+  ]
+ },
+ {
+  "id": "M-0331-104",
+  "at": "2027-03-31 16:40",
+  "kind": "kojin",
+  "slug": "aka",
+  "course": "15",
+  "price": 17600,
+  "occasion": "shoshin",
+  "relation": "joshi",
+  "buyer": {
+   "name": "三宅 由美",
+   "dept": "人事部",
+   "people": 6
+  },
+  "to": {
+   "company": "",
+   "title": "部長",
+   "name": "濵田 信一",
+   "place": "jitaku"
+  },
+  "gift": {
+   "omote": "御昇進御祝",
+   "mode": "names",
+   "dept": "",
+   "names": [
+    "三宅 由美",
+    "桒原 蓮"
+   ],
+   "company": "",
+   "title": "",
+   "others": false,
+   "paper": "shiro",
+   "card": "部長になっても、昼は食堂で会いましょう。",
+   "members": []
+  },
+  "status": "sumi",
+  "due": "2027-04-01 10:00",
+  "ship": "2027-04-01",
+  "checks": [
+   {
+    "kind": "ji",
+    "state": "ok",
+    "text": "「濵」「桒」は名刺の写真で確かめ済み"
+   }
+  ]
+ }
+]

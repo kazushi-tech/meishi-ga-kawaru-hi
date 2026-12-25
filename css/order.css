@@ -1,0 +1,68 @@
+/* かご：左に写真、右で確かめて注文 */
+.ka{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.ka-photo picture{position:sticky;top:var(--obi);height:calc(100svh - var(--obi));max-height:1000px}
+.ka-photo img{width:100%;height:100%;object-fit:cover}
+.ka-body{padding:clamp(28px,3.4vw,56px) var(--edge) 80px clamp(32px,5vw,88px);display:grid;gap:30px;align-content:start}
+.ka h1{font-size:clamp(28px,3vw,44px)}
+.ka-item h2{font-size:clamp(20px,1.8vw,26px)}
+.ka-item h2 a{text-decoration-color:var(--hai-3)}
+.ka-row{display:grid;grid-template-columns:minmax(0,1fr) 7em;gap:14px;margin-top:10px}
+.err{margin-top:6px;color:var(--beni);font-weight:700;font-size:15px}
+.ka-sum{border-top:1.5px solid var(--sumi)}
+.ka-sum div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding-block:9px}
+.ka-sum dd{white-space:nowrap;text-align:end}
+.ka-total{border-top:1px solid var(--hai-2);margin-top:5px}
+.ka-total dt{font-weight:700}
+.ka-total b{display:block;font:800 clamp(34px,3.4vw,50px)/1.25 var(--min)}
+.ka-total small{font-size:15px}
+.ka-noshi legend{margin-bottom:8px}
+.era{position:relative;display:block}
+.era+.era{margin-top:8px}
+.era input{position:absolute;left:18px;top:21px;width:20px;height:20px;margin:0;accent-color:var(--beni)}
+.era>span{display:block;padding:14px 18px 14px 52px;background:var(--hai);border-radius:var(--r);font-size:15.5px;line-height:1.7;cursor:pointer}
+.era>span>b{display:block;font-size:17px}
+.era input:checked+span{background:var(--beni-usu)}
+.era input:focus-visible+span{outline:3px solid var(--sumi);outline-offset:3px}
+.ka-who fieldset{margin-top:14px}
+.ka-who legend{margin-bottom:6px}
+.ka-go{min-height:64px;font-size:19px}
+/* かごが空 */
+.kara{padding-block:clamp(36px,4vw,72px) clamp(72px,9vw,128px)}
+.kara h1:focus{outline:0;box-shadow:none}
+.kara .lead{margin-top:8px}
+.kara ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(14px,1.8vw,24px);margin-top:36px}
+.kara a{display:block;text-decoration:none}
+.kara img{width:100%;aspect-ratio:1;max-height:34svh;object-fit:cover}
+.kara b{display:block;margin-top:12px;font:800 clamp(20px,1.9vw,26px)/1.5 var(--min)}
+.kara a:hover b{text-decoration:underline;text-decoration-thickness:2px}
+.kara li span{font-size:15px;color:var(--sumi-2)}
+/* 注文の終わり */
+.ow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--hai)}
+/* 写真は列の高さまで広げる。字を大きくして列が伸びても、のしの箱（写真の幅の72%）は切らない */
+.ow{min-height:38vw}
+.ow-photo{container-type:size;overflow:hidden;position:relative}
+.ow-photo .np{position:absolute;left:50%;top:50%;width:min(max(100cqw,148.6cqh),134cqw);transform:translate(-50%,-50%)}
+.ow-next{align-self:center;padding:36px var(--edge) 36px clamp(28px,4vw,64px)}
+.ow h1{font:700 17px/1.7 var(--go)}
+.ow h2{margin-top:10px;font-size:clamp(30px,3.5vw,52px);line-height:1.35}
+.ow-due{margin-top:14px;font-size:18px}
+.ow-due b{font:800 clamp(22px,2vw,30px)/1.5 var(--min);color:var(--beni)}
+.ow-next .btn{margin-top:22px;min-height:62px;font-size:18px;padding-inline:36px}
+.ow-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px clamp(40px,6vw,96px)}
+.ow-dl{margin-top:10px;border-top:1.5px solid var(--sumi)}
+.ow-dl div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding-block:12px;border-bottom:1px solid var(--hai-2);font-size:16px;line-height:1.7}
+.ow-dl dt{color:var(--sumi-2)}
+.ow-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 28px;align-items:center;padding-block:20px;border-bottom:1px solid var(--hai-2)}
+.ow-list li:first-child{padding-top:0}
+.ow-list p{font-size:16px;line-height:1.75}
+@media(max-width:900px){
+  .ka,.ow,.ow-in{grid-template-columns:minmax(0,1fr)}
+  .ow-photo{aspect-ratio:1.486}
+  .ka-photo picture{position:static;height:min(56vw,40svh)}
+  .ka-body{padding:28px var(--edge) 64px}
+  .ow-next{padding:28px var(--edge) 48px}
+  .kara ul{grid-template-columns:1fr 1fr}
+  .kara img{aspect-ratio:1}
+}
+@media(max-width:640px){.ow-list li{grid-template-columns:minmax(0,1fr)}.ow-list .btn,.ow-next .btn{width:100%}.ow-list li>.link{justify-self:start}}
+.ka-occ{font-weight:700;font-size:15px;color:var(--beni)}

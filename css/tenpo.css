@@ -1,0 +1,101 @@
+.u-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px}
+.desk-main:has(.u-desk){padding-top:clamp(16px,1.5vw,28px)}
+.u-filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:8px 0 18px;border-bottom:1.5px solid var(--sumi)}
+.u-filters label{position:relative;display:block}
+.u-filters input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.u-filters span{display:flex;align-items:baseline;gap:.5em;padding:4px 12px 5px;white-space:nowrap;font-weight:500;font-size:15px;line-height:1.5;border-bottom:4px solid transparent}
+.u-filters b{font:800 30px/1.3 var(--min)}
+.u-filters input:hover+span{background:var(--hai)}
+.u-filters input:checked+span{border-color:var(--beni);background:var(--beni-usu);font-weight:700}
+.u-filters input:checked+span b{color:var(--beni)}
+.u-filters input:focus-visible+span{outline:3px solid var(--sumi);outline-offset:-3px}
+.u-desk{display:grid;grid-template-columns:clamp(212px,17vw,264px) minmax(0,1fr);gap:clamp(24px,2.6vw,44px);align-items:start}
+.u-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;width:100%;padding:13px 12px 13px 14px;background:none;border:0;border-bottom:1px solid var(--hai-2);text-align:start;line-height:1.6;font-size:15px}
+.u-row:hover{background:var(--hai)}
+.u-row[aria-current]{background:var(--hai);box-shadow:inset 4px 0 0 var(--beni)}
+.u-row.is-mine{background:var(--beni-usu)}
+.u-when{font-size:14px;color:var(--sumi-2)}
+.u-when b{color:var(--beni);margin-inline-end:.7em}
+.u-who{grid-column:1/-1;grid-row:2;font-weight:700;font-size:17px}
+.u-who{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .6em}
+.u-who small{font-weight:400;font-size:14px;color:var(--sumi-2)}
+.u-what{grid-column:1/-1}
+.u-st{font-size:14px;font-weight:700;white-space:nowrap}
+.u-st[data-st=mitei],.u-st[data-st=kakunin]{color:var(--beni)}
+.u-st[data-st=sumi]{color:var(--sumi-2);font-weight:500}
+.u-note{background:var(--hai);padding:14px;font-size:15px;line-height:1.75;margin-bottom:6px}
+.u-none{padding-block:14px;color:var(--sumi-2)}
+.u-detail{min-width:0}
+.u-dh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 20px;margin-bottom:12px}
+.u-dh p{display:flex;gap:14px;font-size:15px;color:var(--sumi-2)}
+.u-dh h2{font-size:clamp(22px,1.9vw,30px)}
+.u-dh h2:focus{outline:none}
+.u-noshi{position:relative}
+.u-top{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:20px clamp(20px,2.2vw,40px);align-items:start}
+.u-checks{grid-column:2;grid-row:1/span 2}
+.u-souko-b{width:100%;margin-top:12px;font-size:16px;padding-inline:12px}
+.u-mada{position:absolute;left:0;bottom:0;background:var(--sumi);color:#fff;padding:8px 16px;font-weight:700;font-size:15px}
+.u-check{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding-block:9px;border-bottom:1px solid var(--hai-2)}
+.u-ct{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+.u-cb{grid-column:1/-1;grid-row:2}
+.u-check .u-ct~.btn{grid-column:2;grid-row:1}
+.u-check h4{font-size:15px;margin:0;line-height:1.6}
+.u-check p{font-size:15px;line-height:1.65}
+.u-mark{display:inline-block;margin-inline-end:.6em;padding:0 8px;background:var(--sumi);color:#fff;font-size:13px;line-height:1.75;border-radius:var(--r)}
+.u-check .btn{min-width:6.6em;min-height:46px;padding-inline:14px;font-size:15px}
+.u-ok{font-weight:700}
+.u-ji{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.u-check .u-ji-name{font:400 25px/1.4 "Yuji Syuku","Shippori Mincho B1",serif;min-width:0}
+.u-ji .u-ji-name{min-width:4.6em}
+.u-ji-name em{font-style:normal;color:var(--beni)}
+.u-kouho{display:flex;gap:3px}
+.u-kouho label{position:relative}
+.u-kouho input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.u-kouho span{display:grid;justify-items:center;min-width:56px;padding:3px 4px 2px;border-bottom:4px solid var(--hai-2);background:var(--hai)}
+.u-kouho b{font:400 34px/1.15 "Yuji Syuku","Shippori Mincho B1",serif}
+.u-kouho b.is-min{font-family:"Shippori Mincho B1","Noto Serif JP",serif;font-weight:600}
+.u-kouho small{font-size:13px;line-height:1.4}
+.u-kouho input:hover:not(:disabled)+span{background:var(--hai-2)}
+.u-kouho input:checked+span{border-color:var(--beni);background:var(--beni-usu)}
+.u-kouho input:focus-visible+span{outline:3px solid var(--sumi);outline-offset:2px}
+.u-kouho[disabled] input{cursor:default}
+.u-kouho[disabled] input:not(:checked)+span{display:none}
+.u-check .u-yaku{font:800 19px/1.5 var(--min)}
+.u-yaku small{font:400 14px/1.6 var(--go);margin-inline-end:.9em;color:var(--sumi-2)}
+.u-info dl{display:grid;gap:12px}
+.u-info dt{font-size:13px;line-height:1.5;color:var(--sumi-2)}
+.u-info dd{font-weight:700;font-size:16px;line-height:1.55}
+.u-info dd small{display:block;font-weight:400;font-size:14px}
+.u-info q{font-weight:500}
+.u-day{font:800 26px/1.4 var(--min)}
+.u-paper{display:flex;align-items:center;gap:12px}
+.u-sw{width:26px;height:38px;flex:none}
+.u-besshi{margin-top:26px;background:var(--hai);padding:20px 24px}
+.u-besshi h3 small{font-weight:400;font-size:15px;margin-inline-start:.8em}
+.u-besshi ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5em,1fr));gap:2px 16px;margin-top:6px;font:400 20px/1.8 "Yuji Syuku","Shippori Mincho B1",serif}
+.u-act{position:sticky;top:var(--obi);z-index:10;display:flex;align-items:center;justify-content:space-between;gap:6px 16px;padding:0 0 10px;background:#fff;border-bottom:1.5px solid var(--sumi)}
+.u-act h3{font-size:17px;line-height:1.5}
+.u-act p{font-size:15px;line-height:1.5}
+.u-act p b{font:800 22px/1.3 var(--min);color:var(--beni);margin-inline-end:.3em}
+.u-go{display:grid;justify-items:end;flex:none}
+.u-go .btn{padding-inline:22px;font-size:16px}
+.u-go .btn-text{padding:0;min-height:44px;font-size:15px}
+.u-souko{width:min(1080px,calc(100vw - 32px))}
+.u-souko .scroll{margin-top:18px}
+.u-souko .tbl{width:max-content}
+.u-souko .tbl td{max-width:17em;min-width:4em;font-weight:500}
+.u-souko .tbl th{white-space:nowrap}
+@media(max-width:1180px) and (min-width:861px){.u-desk{grid-template-columns:196px minmax(0,1fr)}.u-row{padding-inline:10px 6px}}
+@media(max-width:1500px){.u-tail{display:none}}
+@media(max-width:1040px){.u-top{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.u-checks{grid-column:auto;grid-row:auto}.u-info dl{grid-template-columns:1fr 1fr;gap:18px 20px}}
+@media(max-width:860px){
+  .u-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .u-filters span{padding:4px 8px 6px;font-size:14px}.u-filters b{font-size:28px}
+  .u-desk{grid-template-columns:minmax(0,1fr);gap:40px}
+  .u-noshi{margin-inline:calc(clamp(20px,3.4vw,52px)*-1)}
+  .u-act{margin-inline:calc(clamp(20px,3.4vw,52px)*-1);padding:10px clamp(20px,3.4vw,52px)}
+}
+@media(max-width:600px){
+  .u-act h3{font-size:16px}
+  .u-go .btn{padding-inline:14px;max-width:11em}
+}

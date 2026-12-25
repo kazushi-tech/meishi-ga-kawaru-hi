@@ -1,0 +1,37 @@
+/* のし。幅に合わせて全部が縮む。写真の白い包みの上に重ねるときは .on-photo を付ける */
+.noshi{position:relative;aspect-ratio:1.42;container-type:inline-size;color:#17161a;font-family:"Yuji Syuku","Shippori Mincho B1","Noto Serif JP",serif;font-weight:400;user-select:none}
+.noshi.paper,.paper>.noshi{background:#fff}
+.noshi svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden}
+/* 写真の上では、紐を箱の左右の辺でちょうど切る。のしが箱より狭いときは、その差（--nobi）だけ外へ延ばす */
+@property --nobi{syntax:"<length>";inherits:true;initial-value:0px}
+:is(.on-photo,.m-at) .noshi svg{overflow:visible;clip-path:inset(-8% calc(var(--nobi)*-1))}
+:is(.np-at,.at,.m-at)>.noshi{--nobi:calc((100cqw - min(100cqw,142cqh))/2)}
+:is(.stage-in,.m-stage[data-shop=meishi]) .hako>.noshi,.m-stage[data-shop=meishi] .m-at>.noshi{--nobi:calc((100cqw - min(100cqw,142cqh))/2 + 1.05cqw)} /* 紅の写真は、測った面より箱の角の丸みぶん外まで */
+.noshi .mz-up{filter:drop-shadow(0 .28cqw .24cqw rgb(70 45 35/.26))}
+.noshi .ns-omote,.noshi .ns-names{position:absolute;writing-mode:vertical-rl;text-orientation:upright;line-height:1;white-space:nowrap}
+.noshi .ns-omote{left:50%;top:5%;transform:translateX(-50%);font-size:calc(var(--s)*1cqw);letter-spacing:.03em}
+.noshi .ns-names{left:50%;top:60%;height:36.4%;transform:translateX(-50%)}
+.noshi .ns-main{display:flex;flex-direction:row;align-items:center;height:100%}
+.noshi .ns-cols{display:flex;flex-direction:column;gap:calc(var(--s)*.44cqw);justify-content:center}
+.noshi .ns-name{font-size:calc(var(--s)*1cqw);letter-spacing:.05em}
+.noshi .ns-name{position:relative}
+.noshi .ns-hoka{position:absolute;right:calc(100% + .7cqw);bottom:0;font-size:.62em;letter-spacing:.06em}
+.noshi .ns-title{font-size:calc(var(--t)*1cqw);margin-block-end:1cqw;align-self:center;letter-spacing:.04em}
+.noshi .ns-co{position:absolute;inset-inline-start:0;right:calc(100% + .35em);right:auto;left:calc(100% + .5cqw);font-size:calc(var(--n)*1cqw);letter-spacing:.04em}
+.noshi .ns-gap{display:inline-block;block-size:auto;inline-size:.3em}
+.noshi .ns-alt{font-family:"Shippori Mincho B1","Noto Serif JP",serif;font-weight:600}
+/* 写真の上：のし紙の上下の縁を細い影で見せ、紙が1枚掛かっているようにする */
+.on-photo .noshi{mix-blend-mode:multiply;box-shadow:inset 0 1px 0 rgb(96 84 76/.34),inset 0 -1px 0 rgb(96 84 76/.42),0 .5cqw .7cqw -.35cqw rgb(60 48 42/.4)}
+/* 小さく出すときは影を消し、束で描いた水引に替える（細かい画面では、もっと小さくなるまで1本ずつ見せる） */
+.noshi .mz-s{display:none}
+@container (max-width:300px){.noshi .mz-up{filter:none}}
+@media (max-resolution:1.49dppx){@container (max-width:320px){.noshi .mz-l{display:none}.noshi .mz-s{display:inline}}}
+@media (min-resolution:1.5dppx){@container (max-width:170px){.noshi .mz-l{display:none}.noshi .mz-s{display:inline}}}
+/* 写真＋のし */
+.np{position:relative;overflow:hidden}
+.np picture,.np img{width:100%;height:100%;object-fit:cover}
+.np-at{position:absolute;left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:calc(var(--w)*1%);height:calc(var(--h)*1%);display:grid;place-items:center;container-type:size}
+.np-at>.noshi{width:min(100cqw,142cqh)}
+/* 名刺の前の肩書：小さくても読めるように、字を濃く大きくし、線は細く1本に */
+.meishi .m-title s{color:#4d4b51;font-size:.92em;background-image:linear-gradient(rgb(181 18 27/.85),rgb(181 18 27/.85));background-size:100% 1px;background-position:0 54%}
+@container (max-width:270px){.meishi .m-title{font-size:9.8cqw}.meishi .m-org{font-size:7.2cqw}}
